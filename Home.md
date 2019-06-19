@@ -3,3 +3,5 @@
 2. branch controller
 3. issue & flow
 4. manage
+
+![](img/work-tree.png)
