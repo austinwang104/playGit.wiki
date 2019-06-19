@@ -4,4 +4,4 @@
 3. issue & flow
 4. manage
 
-![](img/work-tree.png)
+![](https://github.com/austinwang104/playGit/blob/dev/img/work-tree.png?raw=true)
